@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "experiment-agent": {
+      "command": "C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+      "args": [
+        "E:\\visual\\PythonApplication1\\mcp_server.py"
+      ]
+    }
+  }
+}
